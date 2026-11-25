@@ -1,12 +1,12 @@
-# CSS Specificity Calculator
+# Selector Specificity Breakdown
 
 Type any CSS selector and get its specificity as (a, b, c), with a plain-English breakdown of exactly what contributed. Switch to compare mode and it tells you which of two selectors wins a conflict and why. Runs entirely in your browser, no server, no tracking, no external dependencies.
 
-**Live demo:** https://0xelitesystem.github.io/css-specificity-calculator/
+**Live demo:** https://0xelitesystem.github.io/selector-specificity-breakdown/
 
 ## Live demo
 
-https://0xelitesystem.github.io/css-specificity-calculator/
+https://0xelitesystem.github.io/selector-specificity-breakdown/
 
 ## Features
 
@@ -48,8 +48,8 @@ The one thing the page saves is your light or dark theme choice, written to `loc
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/css-specificity-calculator
-cd css-specificity-calculator
+git clone https://github.com/0xelitesystem/selector-specificity-breakdown
+cd selector-specificity-breakdown
 ```
 
 Then open `index.html` in any modern browser, or serve the folder with `python -m http.server` and visit http://localhost:8000/.
